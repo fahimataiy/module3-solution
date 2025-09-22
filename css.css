@@ -1,0 +1,14 @@
+*{
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	font-family: "Comic Relief", system-ui;
+}
+div {
+	text-align: center;
+	background-color: #999999;
+	color: black;
+}
+.row{
+	padding: 10px;
+}
